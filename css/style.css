@@ -1,0 +1,498 @@
+/* Importăm fonturile */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FFF5E1; /* Culoarea de fundal pastelată */
+    color: #5A3E2B; /* Culoare pentru text */
+}
+header {
+    background-color: #EADBC8;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menu-icon {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #B6895B;
+}
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #B6895B;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 10px auto;
+}
+/* Sidebar stilizare */
+/* Stilizarea pentru Sidebar */
+.sidebar {
+    position: fixed;
+    left: -250px; /* Sidebar-ul este ascuns la început */
+    top: 0;
+    width: 250px;
+    height: 100%;
+    background-color: #B6895B; /* Culoare dorită pentru fundalul sidebar-ului */
+    color: white;
+    transition: 0.3s;
+    padding-top: 60px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5); /* Efect de umbră pentru sidebar */
+}
+
+/* Stilizare pentru linkuri din sidebar */
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 16px;
+    display: block;
+    transition: 0.3s;
+}
+
+/* Când un link este hover, se schimbă fundalul */
+.sidebar ul li a:hover {
+    background-color: #8A5B3F; /* Culoare ușor mai închisă la hover */
+}
+
+/* Butonul de închidere „X” */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 36px;
+    color: white;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 9999; /* Se asigură că este deasupra altor elemente */
+}
+
+/* Stiluri pentru sidebar-ul care devine vizibil */
+.sidebar.open {
+    left: 0;
+    box-shadow: 5px 0 15px rgba(0, 0, 0, 0.5); /* Umbra puternică când sidebar-ul este vizibil */
+}
+
+/* Stil pentru iconița de meniu (☰) */
+.menu-icon {
+    font-size: 30px;
+    cursor: pointer;
+    padding: 10px;
+    color: #B6895B; /* Culoarea dorită pentru fundalul meniului */
+    background: none;
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+.banner {
+    background-image: url("../images/baner.jpg"); /* Înlocuiește cu imaginea ta */
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #FFF5E1;
+    font-family: 'Playfair Display', serif;
+    position: relative;
+}
+
+.banner-content {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px 40px;
+    border-radius: 10px;
+}
+
+.banner h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.banner span {
+    font-weight: bold;
+    color: #EADBC8;
+}
+
+.banner button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #B6895B;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.banner button:hover {
+    background-color: #8C5A3B;
+}
+.carusel {
+    width: 100%; /* Caruselul va ocupa întreaga lățime a paginii */
+    overflow: hidden; /* Ascundem imaginile care ies din cadrul caruselului */
+    margin: 0 auto;
+}
+
+.carusel-container {
+    display: flex;
+    transition: transform 1s ease-in-out; /* Vom adăuga o tranziție lină la mișcarea caruselului */
+}
+
+.carusel-slide {
+    flex: 0 0 20%; /* Fiecare imagine va ocupa 20% din lățimea caruselului (5 imagini pe pagină) */
+    padding: 0 10px;
+}
+
+.carusel-slide img {
+    width: 100%; /* Imaginile vor umple complet 100% din lățimea fiecărui element */
+    height: auto; /* Întotdeauna se vor adapta la înălțimea lor, fără distorsiuni */
+    object-fit: cover; /* Imaginile vor fi corect dimensionate pentru a acoperi cadrul lor */
+    border-radius: 30px;
+}
+.descriere-cafenea {
+    text-align: center;
+    max-width: 70%;
+    margin: 50px auto; /* Îl centrează pe pagină */
+    font-size: 1.2rem;
+    font-family: "Poppins", sans-serif;
+    color: #5a4634; /* Un maro elegant */
+    background-color: #fff5e1; /* Un bej cald */
+    padding: 20px;
+    border-radius: 10px; /* Rotunjim colțurile */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Un efect subtil de umbră */
+}
+.meniu {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #FFF5E1;
+}
+
+.meniu h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 36px;
+    color: #B6895B;
+    margin-bottom: 20px;
+}
+
+.categorie {
+    margin-top: 40px;
+}
+
+.categorie h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    color: #8C5A3B;
+    margin-bottom: 10px;
+}
+
+.produse {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.produs {
+    background: #EADBC8;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    width: 200px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.produs img {
+    width: 100%;
+    border-radius: 10px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.produs h4 {
+    margin: 10px 0;
+    font-size: 20px;
+    color: #5A3E2B;
+}
+
+.produs p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #B6895B;
+    font-style: italic;
+}
+.produs {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.produs:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
+    background-color: #f8ede3;
+}
+.categorie {
+    border-bottom: 2px solid #B6895B;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+.livrare-container {
+    text-align: center;
+    padding: 20px;
+}
+
+.livrare-hero {
+    position: relative;
+}
+
+.livrare-hero img {
+    width: 50%;
+    max-height: 600px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.livrare-hero h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #FFF5E1;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-family: 'Playfair Display', serif;
+    font-size: 2em;
+}
+
+.livrare-detalii {
+    background-color: #FFF5E1;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.livrare-detalii h2 {
+    color: #B6895B;
+    font-family: 'Playfair Display', serif;
+}
+
+.livrare-detalii p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1em;
+    margin: 10px 0;
+}
+
+.livrare-btn {
+    display: inline-block;
+    background-color: #B6895B;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.livrare-btn:hover {
+    background-color: #8B5E3C;
+}
+/* Stiluri pentru pagina de blog */
+#blog-page {
+    background-color: #FFF5E1; /* Fondul pentru blog */
+}
+
+/* Stiluri pentru articolele de pe blog */
+#blog-page .blog-posts {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+/* Stiluri pentru fiecare articol */
+#blog-page .blog-post {
+    background-color: #FFF;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+#blog-page .blog-post:hover {
+    transform: translateY(-10px);
+}
+
+/* Stiluri pentru imagini */
+#blog-page .post-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Titlurile articolelor */
+#blog-page .blog-post h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: #B6895B;
+}
+
+/* Excerpt */
+#blog-page .post-excerpt {
+    font-size: 1rem;
+    color: #555;
+    margin: 10px 0;
+}
+
+/* Link pentru citirea mai multor detalii */
+#blog-page .read-more {
+    text-decoration: none;
+    font-size: 1rem;
+    color: #B6895B;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+#blog-page .read-more:hover {
+    color: #EADBC8;
+}
+.full-text{
+    display: none;
+}
+/* Stiluri generale */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FFF5E1;
+    margin: 0;
+    padding: 0;
+}
+
+/* Stiluri pentru pagina Despre Noi */
+.despre-page header {
+    background-color: #B6895B;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.despre-page .about-us {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #EADBC8;
+    border-radius: 8px;
+}
+
+.despre-page .about-us h2,
+.despre-page .about-us h3 {
+    color: #B6895B;
+}
+
+.despre-page .about-us p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.despre-page .about-us img.cafenea-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+/* Stiluri pentru sidebar */
+.despre-page .sidebar {
+    width: 250px;
+    background-color: #B6895B;
+    padding: 15px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+}
+
+.despre-page .sidebar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.despre-page .sidebar ul li a {
+    text-decoration: none;
+    color: white;
+    display: block;
+    padding: 10px;
+    margin: 5px 0;
+    background-color: #B6895B;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.despre-page .sidebar ul li a:hover {
+    background-color: #EADBC8;
+}
+/* Stiluri pentru secțiunea Despre Noi */
+.despre {
+    padding: 20px;
+    text-align: center;
+}
+
+/* Stiluri pentru galerie */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Face galeria să se adapteze */
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.gallery-item img {
+    width: 100%; /* Asigură că imaginile nu ies din container */
+    height: auto; /* Menține proporțiile imaginii */
+    border-radius: 8px; /* Marginile rotunjite pentru imagini */
+    transition: transform 0.3s ease; /* Efect de tranziție la hover */
+}
+
+.gallery-item img:hover {
+    transform: scale(1.05); /* Mărirea imaginii când se trece cu mouse-ul peste ea */
+}
+
+/* Stiluri pentru textul sub imagini */
+.gallery-item p {
+    font-size: 14px;
+    color: #555;
+    margin-top: 10px;
+    font-style: italic;
+}
